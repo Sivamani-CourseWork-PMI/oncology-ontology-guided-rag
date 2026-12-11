@@ -1,0 +1,102 @@
+[
+  {
+    "id": "Q01",
+    "question": "What is cancer?",
+    "reference_answer": "Cancer is a disease in which abnormal cells grow uncontrollably and may invade nearby tissues or spread to other parts of the body."
+  },
+  {
+    "id": "Q02",
+    "question": "What are common symptoms of cancer?",
+    "reference_answer": "Common warning signs may include unexplained weight loss, persistent fatigue, unusual lumps, unexplained bleeding, persistent pain, and changes in bowel or bladder habits. Symptoms vary by cancer type."
+  },
+  {
+    "id": "Q03",
+    "question": "What are major risk factors for cancer?",
+    "reference_answer": "Cancer risk factors include tobacco use, alcohol consumption, certain infections, inherited genetic changes, radiation exposure, obesity, and environmental exposures."
+  },
+  {
+    "id": "Q04",
+    "question": "What is the difference between benign and malignant tumors?",
+    "reference_answer": "Benign tumors are non-cancerous and do not invade nearby tissues or spread to distant organs. Malignant tumors are cancerous and can invade surrounding tissues and metastasize."
+  },
+  {
+    "id": "Q05",
+    "question": "What is metastasis?",
+    "reference_answer": "Metastasis is the spread of cancer cells from the original tumor to distant parts of the body, commonly through the blood or lymphatic system."
+  },
+  {
+    "id": "Q06",
+    "question": "What is a cancer biopsy?",
+    "reference_answer": "A biopsy is a procedure in which a sample of tissue or cells is collected and examined, usually under a microscope, to help determine whether cancer is present."
+  },
+  {
+    "id": "Q07",
+    "question": "What is cancer staging?",
+    "reference_answer": "Cancer staging describes the extent of cancer in the body, including the size or extent of the primary tumor, nearby lymph node involvement, and spread to distant organs."
+  },
+  {
+    "id": "Q08",
+    "question": "What does the TNM staging system mean?",
+    "reference_answer": "TNM stands for Tumor, Node, and Metastasis. T describes the primary tumor, N describes nearby lymph node involvement, and M describes distant metastasis."
+  },
+  {
+    "id": "Q09",
+    "question": "What is chemotherapy?",
+    "reference_answer": "Chemotherapy is a cancer treatment that uses drugs to destroy cancer cells or prevent them from growing and dividing."
+  },
+  {
+    "id": "Q10",
+    "question": "What is radiation therapy?",
+    "reference_answer": "Radiation therapy uses high-energy radiation to damage cancer cells and control or destroy tumors."
+  },
+  {
+    "id": "Q11",
+    "question": "What is immunotherapy?",
+    "reference_answer": "Immunotherapy is a cancer treatment that helps the immune system recognize and attack cancer cells."
+  },
+  {
+    "id": "Q12",
+    "question": "What is targeted therapy?",
+    "reference_answer": "Targeted therapy uses drugs that act on specific molecules or pathways involved in cancer cell growth, survival, or spread."
+  },
+  {
+    "id": "Q13",
+    "question": "What is the difference between chemotherapy and radiation therapy?",
+    "reference_answer": "Chemotherapy generally uses medicines that travel through the body, while radiation therapy uses focused radiation to treat a particular area."
+  },
+  {
+    "id": "Q14",
+    "question": "What are common side effects of chemotherapy?",
+    "reference_answer": "Common chemotherapy side effects may include nausea, vomiting, fatigue, hair loss, mouth sores, and reduced blood cell counts. Side effects depend on the drugs used."
+  },
+  {
+    "id": "Q15",
+    "question": "What is the role of surgery in cancer treatment?",
+    "reference_answer": "Surgery removes cancerous tissue and may be used to diagnose, stage, or treat cancer. Its suitability depends on the cancer type, location, and stage."
+  },
+  {
+    "id": "Q16",
+    "question": "What is cancer screening?",
+    "reference_answer": "Cancer screening involves testing people who do not have symptoms to identify possible cancer or precancerous changes at an earlier stage."
+  },
+  {
+    "id": "Q17",
+    "question": "What is the difference between cancer screening and diagnosis?",
+    "reference_answer": "Screening looks for possible signs of cancer in people without symptoms. Diagnosis uses additional tests to determine whether cancer is actually present."
+  },
+  {
+    "id": "Q18",
+    "question": "How do genetic mutations contribute to cancer?",
+    "reference_answer": "Genetic mutations can affect genes responsible for cell growth, DNA repair, and cell division. Certain mutations can contribute to uncontrolled cell growth and cancer development."
+  },
+  {
+    "id": "Q19",
+    "question": "What is palliative care in oncology?",
+    "reference_answer": "Palliative care focuses on relieving symptoms, managing pain, and improving quality of life for people with serious illnesses, including cancer. It can be provided alongside cancer treatment."
+  },
+  {
+    "id": "Q20",
+    "question": "Why is early cancer detection important?",
+    "reference_answer": "Early detection can identify some cancers before they spread, when treatment may be more effective. The benefits depend on the cancer type and screening method."
+  }
+]

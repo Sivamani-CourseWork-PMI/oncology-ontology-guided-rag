@@ -1,0 +1,45 @@
+{
+  "judge_model": "gemma4:latest",
+  "results": {
+    "70:30:0 (Baseline Hybrid)": {
+      "weights": [
+        0.7,
+        0.3,
+        0.0
+      ],
+      "precision_at_3": 0.7333
+    },
+    "50:30:20 (Baseline Ontology)": {
+      "weights": [
+        0.5,
+        0.3,
+        0.2
+      ],
+      "precision_at_3": 0.7556
+    },
+    "65:25:10 (Damped Ontology)": {
+      "weights": [
+        0.65,
+        0.25,
+        0.1
+      ],
+      "precision_at_3": 0.7556
+    },
+    "55:40:5 (Term-Focused)": {
+      "weights": [
+        0.55,
+        0.4,
+        0.05
+      ],
+      "precision_at_3": 0.7556
+    },
+    "80:20:0 (Semantic-Heavy)": {
+      "weights": [
+        0.8,
+        0.2,
+        0.0
+      ],
+      "precision_at_3": 0.7556
+    }
+  }
+}

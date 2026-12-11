@@ -1,0 +1,119 @@
+{
+    "concepts": {
+        "Cancer": [
+            "cancer",
+            "malignancy"
+        ],
+        "Melanoma": [
+            "melanoma"
+        ],
+        "StomachCancer": [
+            "stomach cancer",
+            "gastric cancer"
+        ],
+        "CervicalCancer": [
+            "cervical cancer"
+        ],
+        "Osteosarcoma": [
+            "osteosarcoma",
+            "bone cancer"
+        ],
+        "Symptom": [
+            "symptom",
+            "symptoms",
+            "sign",
+            "signs"
+        ],
+        "RiskFactor": [
+            "risk factor",
+            "risk factors"
+        ],
+        "Biomarker": [
+            "biomarker",
+            "biomarkers"
+        ],
+        "Diagnosis": [
+            "diagnosis",
+            "diagnostic",
+            "diagnostic test"
+        ],
+        "Biopsy": [
+            "biopsy",
+            "biopsies"
+        ],
+        "Imaging": [
+            "imaging",
+            "CT scan",
+            "MRI",
+            "PET scan"
+        ],
+        "Treatment": [
+            "treatment",
+            "treatments",
+            "therapy"
+        ],
+        "Surgery": [
+            "surgery",
+            "surgical treatment"
+        ],
+        "Chemotherapy": [
+            "chemotherapy",
+            "chemo"
+        ],
+        "RadiationTherapy": [
+            "radiation therapy",
+            "radiotherapy"
+        ],
+        "Immunotherapy": [
+            "immunotherapy"
+        ],
+        "TargetedTherapy": [
+            "targeted therapy"
+        ],
+        "SupportiveCare": [
+            "supportive care"
+        ],
+        "PalliativeCare": [
+            "palliative care"
+        ],
+        "CancerStage": [
+            "cancer stage",
+            "cancer staging",
+            "staging"
+        ],
+        "SideEffect": [
+            "side effect",
+            "side effects",
+            "adverse effect"
+        ]
+    },
+    "relationships": {
+        "Melanoma": [
+            "Cancer"
+        ],
+        "StomachCancer": [
+            "Cancer"
+        ],
+        "CervicalCancer": [
+            "Cancer"
+        ],
+        "Osteosarcoma": [
+            "Cancer"
+        ],
+        "Cancer": [
+            "Symptom",
+            "RiskFactor",
+            "Biomarker",
+            "Diagnosis",
+            "Treatment",
+            "CancerStage"
+        ],
+        "Diagnosis": [
+            "Biopsy",
+            "Imaging"
+        ],
+        "Treatment": [
+            "SideEffect"
+        ]
+    }
+}

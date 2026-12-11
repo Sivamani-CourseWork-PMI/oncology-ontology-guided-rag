@@ -1,7 +1,9 @@
 numpy
-sentence-transformers
-transformers
+scikit-learn
 torch
+transformers
+sentence-transformers
 faiss-cpu
 chromadb
-scikit-learn
+pypdf
+streamlit
